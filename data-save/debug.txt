@@ -1,0 +1,34 @@
+[2026-12-01 12:29:54]-[Action] get_data() info: ['Shorp,1200\n', 'pato,1300\n']
+[2026-12-01 12:29:54]-[Action] get_data() info: ['Shorp,1200\n', 'pato,1300\n']
+[2026-12-01 12:29:54]-[Action] get_data() info: ['Shorp,1200\n', 'pato,1300\n']
+[2026-12-01 12:31:01]-[Action] get_data() info: ['Shorp,1200\n', 'pato,1300\n']
+[2026-12-01 12:31:01]-[Action] get_data() info: ['Shorp,1200\n', 'pato,1300\n']
+[2026-12-01 12:31:01]-[Action] get_data() info: ['Shorp,1200\n', 'pato,1300\n']
+[2026-12-01 12:32:08]-[Action] get_data() info: ['Shorp,1200\n', 'pato,1300\n']
+[2026-12-01 12:32:08]-[Action] get_data() info: ['Shorp,1200\n', 'pato,1300\n']
+[2026-12-01 12:32:08]-[Action] get_data() info: ['Shorp,1200\n', 'pato,1300\n']
+[2026-12-01 12:32:08]-[Action] set_data() info: Shorp,2400.0
+pato,1300.0 added to data-save/score.csv
+[2026-12-01 12:33:04]-[Action] get_data() info: ['Shorp,2400.0\n', 'pato,1300.01500']
+[2026-12-01 12:33:04]-[Action] get_data() info: ['Shorp,2400.0\n', 'pato,1300.01500']
+[2026-12-01 12:33:04]-[Action] get_data() info: ['Shorp,2400.0\n', 'pato,1300.01500']
+[2026-12-01 12:33:04]-[Action] set_data() info: Shorp,3600.0
+pato,1300.015 added to data-save/score.csv
+[2026-12-01 12:33:28]-[Action] get_data() info: ['Shorp,3600.0\n', 'pato,1300.015']
+[2026-12-01 12:33:28]-[Action] get_data() info: ['Shorp,3600.0\n', 'pato,1300.015']
+[2026-12-01 12:33:28]-[Action] get_data() info: ['Shorp,3600.0\n', 'pato,1300.015']
+[2026-12-01 12:33:28]-[Action] set_data() info: Shorp,4800.0
+pato,1300.015 added to data-save/score.csv
+[2026-12-01 12:33:28]-[Action] set_data() info: Azha,1500 added to data-save/score.csv
+[2026-12-01 12:34:37]-[Action] get_data() info: ['Shorp,4800.0\n', 'pato,1300.0\n', 'Azha,1500\n']
+[2026-12-01 12:34:37]-[Action] get_data() info: ['Shorp,4800.0\n', 'pato,1300.0\n', 'Azha,1500\n']
+[2026-12-01 12:34:37]-[Action] get_data() info: ['Shorp,4800.0\n', 'pato,1300.0\n', 'Azha,1500\n']
+[2026-12-01 12:34:37]-[Action] set_data() info: Shorp,6000.0
+pato,1300.0
+Azha,1500.0
+ added to data-save/score.csv
+[2026-12-01 12:34:37]-[Action] get_data() info: ['Shorp,6000.0\n', 'pato,1300.0\n', 'Azha,1500.0\n']
+[2026-12-01 12:34:37]-[Action] set_data() info: Shorp,6000.0
+pato,1300.0
+Azha,3000.0
+ added to data-save/score.csv
